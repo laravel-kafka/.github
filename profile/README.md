@@ -1,5 +1,9 @@
 # Laravel Kafka
 
+
+> [!NOTE]  
+> Laravel Kafka is a community-driven project, created and maintained by [@mateusjungess](https://twitter.com/mateusjungess) with the help of the Laravel community. It is not an official Laravel project and is not affiliated with Laravel.
+
 Use Kafka producers and consumers in your Laravel apps with ease. Laravel Kafka gives you a fluent API for publishing messages, consuming topics, adding middlewares and testing it all without a running broker.
 
 The same API is available in PHP, Go and Rust. If you know one, you already know the others.
