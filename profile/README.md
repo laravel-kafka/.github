@@ -10,14 +10,8 @@ The same API is available in PHP, Go and Rust. If you know one, you already know
 |---|---|---|---|
 | [php](https://github.com/laravel-kafka/php) | PHP 8.1+ with ext-rdkafka, Laravel 9+ | `composer require mateusjunges/laravel-kafka` | [laravelkafka.com/docs](https://laravelkafka.com/docs) |
 | [go](https://github.com/laravel-kafka/go) | Go 1.27+ with cgo, Laravel for Go 0.2+ | `go get go.laravelkafka.com` | [laravelkafka.com/docs/go](https://laravelkafka.com/docs/go) |
-| [rust](https://github.com/laravel-kafka/rust) | Rust 1.99+, Laravel for Rust 0.1.2+ | Coming soon | Coming soon |
+| [rust](https://github.com/laravel-kafka/rust) | Rust 1.99+, Laravel for Rust 0.1.2+ | Coming soon | [laravelkafka.com/docs/rust](https://laravelkafka.com/docs/rust) |
 
-## Supporting packages
-
-The PHP package uses these forks for Avro messages and the Confluent Schema Registry:
-
-- [avro-serde-php](https://github.com/laravel-kafka/avro-serde-php), Avro serialization and deserialization for PHP.
-- [schema-registry-php-client](https://github.com/laravel-kafka/schema-registry-php-client), an API client for the Confluent Schema Registry.
 
 ## Contributing
 
